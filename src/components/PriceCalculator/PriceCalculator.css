@@ -1,0 +1,322 @@
+.price-calculator {
+  padding: var(--section-padding);
+}
+
+.calculator-box {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 24px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+}
+
+.form-step {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.step-number {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-content label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.step-content select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 15px;
+  outline: none;
+}
+
+.step-content select:focus {
+  border-color: var(--color-primary);
+}
+
+.step-desc {
+  display: block;
+  color: var(--color-text-gray);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.turnaround-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.turnaround-card {
+  position: relative;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.turnaround-card.active {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+  box-shadow: 0 0 0 3px rgba(0, 65, 255, 0.15);
+}
+
+.turnaround-radio {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--color-border);
+  border-radius: 50%;
+  background: var(--color-white);
+  transition: var(--transition);
+}
+
+.turnaround-card.active .turnaround-radio {
+  border-color: var(--color-primary);
+}
+
+.turnaround-card.active .turnaround-radio::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background: var(--color-primary);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.turnaround-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary-light);
+  border-radius: 50%;
+}
+
+.turnaround-card strong {
+  font-size: 15px;
+}
+
+.turnaround-card span:last-child {
+  font-size: 13px;
+  color: var(--color-text-gray);
+}
+
+
+.photo-input-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.photo-counter {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.photo-counter button {
+  width: 44px;
+  height: 44px;
+  font-size: 20px;
+  background: var(--color-bg-lighter);
+}
+
+.photo-counter input {
+  width: 80px;
+  text-align: center;
+  border: none;
+  border-left: 1px solid var(--color-border);
+  border-right: 1px solid var(--color-border);
+  height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.photo-counter input::-webkit-outer-spin-button,
+.photo-counter input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+}
+
+.photo-range-wrapper {
+  flex: 1;
+}
+
+.photo-range {
+  width: 100%;
+  accent-color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--color-text-gray);
+}
+
+.bulk-discount {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--color-primary-light);
+  padding: 16px;
+  border-radius: var(--radius-md);
+}
+
+.discount-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-white);
+  border-radius: 50%;
+}
+
+.discount-icon img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.bulk-discount strong {
+  display: block;
+  font-size: 14px;
+}
+
+.bulk-discount p {
+  font-size: 13px;
+  color: var(--color-text-gray);
+}
+
+.discount-badge {
+  margin-left: auto;
+  background: var(--color-primary);
+  color: var(--color-white);
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Estimate box */
+.calculator-estimate {
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  height: fit-content;
+}
+
+.calculator-estimate h3 {
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+.calculator-estimate > p {
+  color: var(--color-text-gray);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.estimate-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+.estimate-row span {
+  color: var(--color-text-gray);
+}
+
+.estimate-row.discount strong {
+  color: var(--color-success);
+}
+
+.estimate-divider {
+  border-top: 1px dashed var(--color-border);
+  margin: 16px 0;
+}
+
+.estimate-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.estimate-total span {
+  font-weight: 600;
+}
+
+.estimate-total strong {
+  font-size: 28px;
+  color: var(--color-primary);
+}
+
+.estimate-secure {
+  font-size: 12px;
+  color: var(--color-text-gray);
+  margin-bottom: 20px;
+}
+
+@media (max-width: 992px) {
+  .calculator-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .calculator-box {
+    padding: 20px;
+  }
+  .turnaround-options {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .photo-input-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+}

@@ -1,0 +1,264 @@
+
+
+.contact-hero {
+  width: 100%;
+  padding: 90px 0;
+  background: var(--color-bg-light);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.contact-hero__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 788px;
+  margin: 0 auto;
+}
+
+.contact-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 47px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.contact-hero__title {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 1.35;
+  text-align: center;
+  color: var(--color-text-dark);
+}
+
+.contact-hero__desc {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--color-text-dark);
+  max-width: 572px;
+  margin-top: 4px;
+}
+
+/* ---------- section layout ---------- */
+
+.contact-section {
+  padding: 90px 0;
+  background: var(--color-white);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 481px 1fr;
+  gap: 95px;
+  align-items: start;   /* stretch sarie start — dutoke force-match korar percentage-trick ta fragile chilo */
+}
+
+/* ---------- left: illustration + info card ---------- */
+
+.contact-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.contact-illustration {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-white);
+}
+
+.contact-illustration img {
+  width: 100%;
+  max-width: 420px;
+  max-height: 340px;   /* fixed cap — image kokhono overflow korbe na, form-er kachakachi height-e thakbe */
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.contact-info-card {
+  flex: none;
+  background: var(--color-primary-light);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;          /* age 16px chilo — Figma-te 10px, tai card choto hobe */
+}
+
+.contact-info-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;           /* age 10px chilo — Figma-te icon-text majhe 5px, kachakachi kora hocche */
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.contact-info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.contact-info-icon img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+/* ---------- right: form ---------- */
+
+.contact-right {
+  background: var(--color-white);
+}
+
+.contact-form__title {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 24px;
+  color: var(--color-text-dark);
+  margin-bottom: 16px;
+}
+
+.contact-form__divider {
+  width: 100%;
+  height: 1px;
+  background: var(--color-border);
+  margin-bottom: 24px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.contact-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact-form__field label {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 16px;
+  color: var(--color-text-dark);
+}
+
+
+.contact-form__field input,
+.contact-form__field textarea {
+  box-sizing: border-box;
+  width: 100%;
+  background: #F3F4F6;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--color-text-dark);
+}
+
+.contact-form__field input::placeholder,
+.contact-form__field textarea::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.contact-form__field input:focus,
+.contact-form__field textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  background: var(--color-white);
+}
+
+.contact-form__field textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.contact-form__submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 16px 0;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 16px;
+  transition: var(--transition);
+}
+
+.contact-form__submit:hover {
+  background: var(--color-primary-dark);
+}
+
+.contact-form__submit svg {
+  width: 16px;
+  height: 16px;
+}
+
+.contact-form__success {
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: var(--color-success);
+  text-align: center;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 992px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .contact-form__row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-hero {
+    padding: 60px 0;
+  }
+
+  .contact-hero__title {
+    font-size: 30px;
+  }
+
+  .contact-hero__desc {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,58 @@
+:root {
+  /* Colors */
+  --primary-blue: #0041FF;
+  --bg-light-blue: #E3EAFE;
+  --text-dark: #1B263B;
+  --text-gray: #4C515B;
+  --white: #FFFFFF;
+  --border-blue: #0041FF;
+
+  /* Typography */
+  --font-roboto: 'Roboto', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+
+  /* Radius */
+  --border-radius-lg: 16px;
+  --border-radius-sm: 6px;
+}
+
+:root {
+  /* Colors */
+  --color-primary: #0041FF;
+  --color-primary-dark: #0033CC;
+  --color-primary-light: #E8EDFF;
+  --color-navy: #0A0F3D;
+  --color-navy-light: #12185A;
+  --color-bg: #FFFFFF;
+  --color-bg-light: #F3F5FF;
+  --color-bg-lighter: #F8F9FE;
+  --color-text-dark: #0F172A;
+  --color-text-gray: #64748B;
+  --color-text-light: #94A3B8;
+  --color-border: #E2E8F0;
+  --color-white: #FFFFFF;
+  --color-success: #16A34A;
+  --color-star: #F59E0B;
+
+  /* Typography */
+  --font-family: 'Inter', 'Segoe UI', sans-serif;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 999px;
+
+  /* Layout */
+  --container-width: 1280px;
+  --section-padding: 90px 0;
+
+  /* Shadow */
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 40px rgba(15, 23, 42, 0.12);
+
+  /* Transition */
+  --transition: 0.3s ease;
+}

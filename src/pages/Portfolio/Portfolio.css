@@ -1,0 +1,212 @@
+/* ============ PORTFOLIO HERO ============ */
+.portfolio-hero {
+  width: 100%;
+  height: 435px;
+  background: #F3F6FD;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  max-width: 842px;
+}
+
+.portfolio-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 47px;
+  background: rgba(0, 65, 255, 0.08);
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 120.51%;
+  text-transform: uppercase;
+  color: var(--primary-blue);
+  margin-bottom: 15px;
+}
+
+.portfolio-hero-title {
+  font-family: var(--font-roboto);
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 135%;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.portfolio-hero-title .text-primary {
+  color: var(--primary-blue);
+}
+
+.portfolio-hero-desc {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 150%;
+  color: var(--text-dark);
+  max-width: 842px;
+}
+
+/* ============ PORTFOLIO GALLERY ============ */
+.portfolio-gallery {
+  padding: 90px 0;
+  background: var(--white);
+}
+
+.portfolio-gallery-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  max-width: 1286px;
+  margin: 0 auto 40px;
+}
+
+.portfolio-gallery-badge {
+  font-family: var(--font-roboto);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0.2em;
+  color: var(--primary-blue);
+}
+
+.portfolio-gallery-title {
+  font-family: var(--font-roboto);
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 120.51%;
+  color: var(--text-dark);
+}
+
+.portfolio-gallery-title .text-primary {
+  color: var(--primary-blue);
+}
+
+.portfolio-gallery-desc {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 120.51%;
+  color: var(--text-dark);
+  max-width: 900px;
+}
+
+.portfolio-gallery-divider {
+  width: 50px;
+  height: 5px;
+  background: var(--primary-blue);
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+/* ---------- Filter tabs ---------- */
+/* ---------- Filter tabs ---------- */
+.portfolio-filters {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 48px;
+  overflow-x: auto;
+  padding: 0 4px 4px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.portfolio-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.portfolio-filter-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  white-space: nowrap;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--primary-blue);
+  background: var(--white);
+  font-family: var(--font-roboto);
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 22px;
+  text-transform: capitalize;
+  color: var(--primary-blue);
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.portfolio-filter-btn.active {
+  background: var(--primary-blue);
+  color: var(--white);
+}
+
+.portfolio-filter-btn:hover:not(.active) {
+  background: rgba(0, 65, 255, 0.06);
+}
+/* ---------- Gallery grid — image only, no text/buttons ---------- */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  max-width: 1286px;
+  margin: 0 auto;
+}
+
+.portfolio-card {
+  width: 100%;
+  aspect-ratio: 294 / 227;
+  border: 1px solid var(--primary-blue);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--white);
+}
+
+.portfolio-card-placeholder {
+  width: 100%;
+  height: 100%;
+  background: #F3F6FD;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 992px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .portfolio-hero-title {
+    font-size: 36px;
+  }
+  .portfolio-gallery-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 576px) {
+  .portfolio-hero {
+    height: auto;
+    padding: 60px 20px;
+  }
+  .portfolio-hero-title {
+    font-size: 28px;
+  }
+  .portfolio-hero-desc {
+    font-size: 16px;
+  }
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+  .portfolio-gallery-title {
+    font-size: 26px;
+  }
+}

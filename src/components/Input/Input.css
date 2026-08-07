@@ -1,0 +1,90 @@
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.input-group label {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 140%;
+  color: var(--color-text-dark);
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 52px;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  transition: var(--transition);
+}
+
+.input-field:focus-within {
+  border-color: var(--color-primary-dark);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.input-field input {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  padding: 0 14px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: var(--color-text-dark);
+}
+
+.input-field input::placeholder {
+  color: var(--color-text-gray);
+  font-weight: 400;
+}
+
+.input-field--phone .input-country-select {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 60%;
+  padding: 0 12px;
+  border-right: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.input-flag {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.input-dropdown-arrow {
+  display: flex;
+  align-items: center;
+}
+
+
+.input-field--password input {
+  padding-right: 8px;
+}
+
+.input-eye-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 100%;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-gray);
+}
+
+.input-eye-btn:hover {
+  color: var(--color-text-dark);
+}

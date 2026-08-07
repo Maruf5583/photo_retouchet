@@ -1,0 +1,305 @@
+/* ==========================================================
+   Services Carousel — before/after comparison cards
+   Uses tokens from variables.css
+   All class names prefixed with `services-carousel__` or `sc-`
+   so they never collide with Services.css / ServicesGrid.css
+   ========================================================== */
+
+.services-carousel {
+  padding: 90px 0;
+  overflow: hidden;
+}
+
+.services-carousel__header {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.services-carousel__title {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-text-dark);
+  margin: 8px 0 16px;
+}
+
+.services-carousel__desc {
+  font-size: 20px;
+  color: var(--color-text-gray);
+  max-width: 520px;
+}
+
+.services-carousel__divider {
+  width: 50px;
+  height: 5px;
+  background: var(--color-primary);
+  border-radius: var(--radius-full);
+  margin-top: 24px;
+}
+
+/* ---------- viewport / track ---------- */
+
+.services-carousel__viewport {
+  position: relative;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  overflow: hidden;
+  padding: 24px 0;
+}
+
+.services-carousel__track {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1);
+  will-change: transform;
+}
+
+/* ---------- nav arrows ---------- */
+
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 71px;
+  height: 71px;
+  border-radius: 50%;
+  background: var(--color-white);
+  border: 2px solid rgba(0, 65, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: var(--transition);
+}
+
+.carousel-arrow:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.carousel-arrow--prev {
+  left: 4%;
+}
+
+.carousel-arrow--next {
+  right: 4%;
+  border-color: var(--color-primary);
+}
+
+/* ---------- dots ---------- */
+
+.services-carousel__dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.carousel-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition: var(--transition);
+}
+
+.carousel-dot.is-active {
+  width: 24px;
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+}
+
+/* ---------- service card (renamed to sc-card, was .service-card) ---------- */
+
+.sc-card {
+  flex: 0 0 auto;
+  width: 908px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  padding: 24px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  opacity: 0.45;
+  transform: scale(0.92);
+  transition: opacity 0.5s ease, transform 0.5s ease, border-color 0.5s ease;
+  pointer-events: none;
+}
+
+.sc-card.is-active {
+  opacity: 1;
+  transform: scale(1);
+  border-color: var(--color-primary);
+  pointer-events: auto;
+}
+
+.sc-card__compare {
+  flex: 0 0 auto;
+  width: 417px;
+  height: 322px;
+}
+
+.sc-card__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.sc-card__category {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.sc-card__title {
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--color-text-dark);
+}
+
+.sc-card__desc {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text-dark);
+}
+
+.sc-card__price {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--color-primary);
+}
+
+.sc-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* ---------- before/after slider ---------- */
+
+.ba-slider {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+}
+
+.ba-slider__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.ba-slider__before-wrap {
+  position: absolute;
+  inset: 0;
+}
+
+.ba-slider--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-bg-light);
+  color: var(--color-text-light);
+  font-size: 14px;
+  cursor: default;
+}
+
+.ba-badge {
+  position: absolute;
+  top: 15px;
+  padding: 5px 9px;
+  border-radius: 4px;
+  font-size: 10px;
+  color: var(--color-white);
+  pointer-events: none;
+}
+
+.ba-badge--before {
+  left: 15px;
+  background: var(--color-text-dark);
+}
+
+.ba-badge--after {
+  right: 15px;
+  background: var(--color-primary);
+}
+
+.ba-slider__handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-left: 2px solid var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(-1px);
+  pointer-events: none;
+}
+
+.ba-slider__handle-btn {
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.ba-slider__handle-btn svg {
+  width: 10px;
+  height: 10px;
+  margin: 0 -3px;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 960px) {
+  .services-carousel__title {
+    font-size: 32px;
+  }
+
+  .sc-card {
+    width: 88vw;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .sc-card__compare {
+    width: 100%;
+    height: 260px;
+  }
+
+  .carousel-arrow {
+    width: 48px;
+    height: 48px;
+  }
+
+  .carousel-arrow--prev {
+    left: 2%;
+  }
+
+  .carousel-arrow--next {
+    right: 2%;
+  }
+}

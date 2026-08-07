@@ -1,0 +1,386 @@
+
+.service-for-hero {
+  width: 100%;
+  background: #F3F6FD;
+  padding: 100px 0 80px;
+}
+
+.service-for-hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+.service-for-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  max-width: 788px;
+}
+
+.service-for-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 47px;
+  background: rgba(0, 65, 255, 0.08);
+  font-family: var(--font-roboto);
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--primary-blue);
+  letter-spacing: 0.5px;
+}
+
+.service-for-hero-title {
+  font-family: var(--font-roboto);
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 135%;
+  color: var(--text-dark);
+}
+
+.service-for-hero-title .text-primary {
+  color: var(--primary-blue);
+}
+
+.service-for-hero-desc {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 150%;
+  color: var(--text-gray);
+  max-width: 788px;
+}
+
+.service-for-hero-btns {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.service-for-hero-btns .service-for-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-family: var(--font-roboto);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+
+.service-for-hero-btns .service-for-btn .arrow-icon {
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+
+.service-for-hero-btns .service-for-btn:hover .arrow-icon {
+  transform: translateX(3px);
+}
+
+.service-for-hero-btns .service-for-btn-primary {
+  background: var(--primary-blue);
+  color: var(--white);
+}
+
+.service-for-hero-btns .service-for-btn-primary:hover {
+  background: #0033CC;
+}
+
+.service-for-hero-btns .service-for-btn-outline {
+  background: transparent;
+  color: var(--primary-blue);
+  border: 1px solid var(--primary-blue);
+}
+
+.service-for-hero-btns .service-for-btn-outline:hover {
+  background: rgba(0, 65, 255, 0.06);
+}
+
+
+.service-for-hero-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  width: 100%;
+}
+
+.service-for-hero-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 16px;
+  background: var(--white);
+  border: 1px solid var(--border-blue);
+  border-radius: 12px;
+}
+
+.service-for-hero-card-image {
+  width: 100%;
+  height: 207px;
+  position: relative;
+}
+
+.service-for-hero-card-info {
+  width: 100%;
+  text-align: center;
+}
+
+.service-for-hero-card-info h4 {
+  font-family: var(--font-roboto);
+  font-weight: 500;
+  font-size: 18px;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.service-for-hero-card-info p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+/* ============ SERVICES SECTION ============ */
+.service-for-services-section {
+  padding: 80px 0;
+  background: var(--white);
+}
+
+.service-for-services-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.service-for-services-badge {
+  font-family: var(--font-roboto);
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 0.2em;
+  color: var(--primary-blue);
+}
+
+.service-for-services-title {
+  font-family: var(--font-roboto);
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 120.51%;
+  color: var(--text-dark);
+}
+
+.service-for-services-title .text-primary {
+  color: var(--primary-blue);
+}
+
+.service-for-services-desc {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 120.51%;
+  color: var(--text-gray);
+  max-width: 750px;
+}
+
+.service-for-services-divider {
+  width: 50px;
+  height: 5px;
+  background: var(--primary-blue);
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+/* ---------- Filter Buttons: FORCE single line (Figma exact) ---------- */
+.service-for-services-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 20px;
+  margin: 0 auto 40px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.service-for-services-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.service-for-filter-btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--primary-blue);
+  background: var(--white);
+  color: var(--primary-blue);
+  font-family: var(--font-roboto);
+  font-weight: 500;
+  font-size: 16px;
+  text-transform: capitalize;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.service-for-filter-btn.active {
+  background: var(--primary-blue);
+  color: var(--white);
+}
+
+.service-for-filter-btn:hover:not(.active) {
+  background: rgba(0, 65, 255, 0.06);
+}
+
+/* --- Services Grid (2 Columns, Side by Side) --- */
+.service-for-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* ★★★ কার্ড পাশাপাশি আরও টাইট করা হলো ★★★ */
+.service-for-service-card {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between;
+  gap: 16px !important;
+  padding: 17px;
+  background: var(--white);
+  border: 1px solid var(--border-blue);
+  border-radius: 11px;
+}
+
+.service-for-service-card-image {
+  flex: 0 0 288px;
+  width: 288px;
+  height: 222px;
+  min-width: 288px;
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.service-for-service-card-placeholder {
+  width: 100%;
+  height: 100%;
+  background: #f5f5f5;
+}
+
+.service-for-service-card-content {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.service-for-service-card-content h3 {
+  font-family: var(--font-roboto);
+  font-weight: 500;
+  font-size: 19px;
+  color: var(--text-dark);
+}
+
+.service-for-service-card-content p {
+  font-family: var(--font-roboto);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 150%;
+  color: var(--text-dark);
+}
+
+.service-for-service-price {
+  font-family: var(--font-roboto);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--primary-blue);
+}
+
+.service-for-service-card-btns {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+  flex-wrap: nowrap;
+}
+
+.service-for-btn-sm {
+  padding: 9px 14px;
+  font-size: 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Arrow icon styles for service card buttons */
+.service-for-service-card-btns .service-for-btn .arrow-icon {
+  width: 14px;
+  height: 14px;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect - arrow moves right */
+.service-for-service-card-btns .service-for-btn:hover .arrow-icon {
+  transform: translateX(3px);
+}
+
+.service-for-service-card-btns .service-for-btn-primary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--primary-blue);
+  color: var(--white);
+  font-family: var(--font-roboto);
+  font-weight: 400;
+}
+
+.service-for-service-card-btns .service-for-btn-outline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: var(--primary-blue);
+  border: 1px solid var(--primary-blue);
+  font-family: var(--font-roboto);
+  font-weight: 400;
+}
+
+/* ============ RESPONSIVE - ARROW ICON ADJUSTMENTS ============ */
+@media (max-width: 768px) {
+  .service-for-hero-btns .service-for-btn .arrow-icon {
+    width: 14px;
+    height: 14px;
+  }
+  
+  .service-for-service-card-btns .service-for-btn .arrow-icon {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .service-for-hero-btns .service-for-btn .arrow-icon {
+    width: 12px;
+    height: 12px;
+  }
+  
+  .service-for-service-card-btns .service-for-btn .arrow-icon {
+    width: 10px;
+    height: 10px;
+  }
+}

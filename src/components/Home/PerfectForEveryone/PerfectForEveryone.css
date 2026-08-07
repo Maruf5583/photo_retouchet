@@ -1,0 +1,98 @@
+.perfect-for {
+  padding: var(--section-padding);
+  background: var(--color-bg-lighter);
+}
+
+.perfect-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 24px;
+}
+
+.perfect-main-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  text-align: center;
+}
+
+.perfect-main-card img {
+  width: 100%;
+  max-width: 220px;
+  margin: 0 auto 24px;
+  display: block;
+}
+
+.perfect-main-card h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: var(--color-text-dark);
+}
+
+.perfect-main-card p {
+  color: var(--color-text-gray);
+  font-size: 14px;
+}
+
+.perfect-side-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.perfect-side-card {
+  flex: 1;
+  background: var(--color-white);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+
+.perfect-side-icon {
+  width: 110px;
+  height: 110px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.perfect-side-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.perfect-side-card h4 {
+  font-size: 17px;
+  margin-bottom: 6px;
+  color: var(--color-text-dark);
+}
+
+.perfect-side-card p {
+  font-size: 13px;
+  color: var(--color-text-gray);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .perfect-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .perfect-side-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .perfect-side-icon {
+    width: 90px;
+    height: 90px;
+  }
+}

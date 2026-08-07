@@ -1,0 +1,91 @@
+.why-choose-us {
+  background: var(--color-bg-lighter);
+  padding: 64px 0 96px; /* <-- top/bottom breathing room for the whole section; increase 96px for a bigger gap below */
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* Frame 41 */
+.why-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  gap: 10px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* image 23 */
+.why-icon {
+  width: 174px;
+  height: 174px;
+  flex: none;
+}
+
+.why-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Frame 42 */
+.why-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Frame 36 */
+.why-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  width: 100%;
+}
+
+.why-card h4 {
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 150%;
+  color: #1b263b;
+  margin: 0;
+}
+
+.why-card p {
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  color: #4c515b;
+  margin: 0;
+}
+
+.why-link {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  color: #0041ff;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+/* Vector 6 */
+.why-underline {
+  display: block;
+  width: 50px;
+  height: 0;
+  border: 3px solid #0041ff;
+  border-radius: 4px;
+}
